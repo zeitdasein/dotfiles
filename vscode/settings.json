@@ -1,0 +1,43 @@
+{
+  "workbench.colorTheme": "Monospace Dark",
+  "workbench.statusBar.visible": false,
+  "workbench.startupEditor": "none",
+  "workbench.tips.enabled": false,
+  "workbench.sideBar.location": "right",
+
+  "workbench.iconTheme": "material-icon-theme",
+  "material-icon-theme.hidesExplorerArrows": true,
+
+  "workbench.editor.showTabs": "single",
+  "workbench.editor.showIcons": false,
+  "workbench.editor.labelFormat": "medium",
+  "breadcrumbs.enabled": false,
+
+  "workbench.tree.indent": 16,
+  "workbench.tree.enableStickyScroll": false,
+  "workbench.tree.renderIndentGuides": "none",
+
+  "explorer.compactFolders": false,
+  "explorer.confirmDragAndDrop": false,
+  "explorer.confirmDelete": false,
+
+  "editor.minimap.enabled": false,
+  "editor.fontLigatures": true,
+
+  "editor.smoothScrolling": true,
+  "editor.cursorSmoothCaretAnimation": "explicit",
+  "editor.cursorBlinking": "expand",
+  "terminal.integrated.smoothScrolling": true,
+
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[yaml]": {
+    "editor.defaultFormatter": "redhat.vscode-yaml",
+  },
+
+  "window.zoomLevel": 1,
+  "window.customTitleBarVisibility": "never",
+  "terminal.integrated.fontFamily": "monospace",
+  "redhat.telemetry.enabled": true,
+  "workbench.activityBar.location": "hidden",
+}
