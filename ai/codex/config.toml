@@ -1,0 +1,4 @@
+# MCP fragment. install.sh registers it through `codex mcp add`.
+[mcp_servers.context7]
+command = "npx"
+args = ["-y", "@upstash/context7-mcp@latest"]

@@ -1,0 +1,14 @@
+# Local agent state and downloaded packages
+/.agents/skills/
+/.claude/
+/.codex/
+/.aws/
+/.codegraph/
+/.codebase-memory/
+
+# Local credentials and Python artifacts
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
